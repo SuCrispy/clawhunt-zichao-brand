@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>字潮 ZICHAO 2027 · 品牌规范 / Brand Guidelines</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#boards">跳到品牌手册正文</a>
+
+  <header class="topbar" data-role="topbar">
+    <div class="topbar-brand">
+      <span class="topbar-mark" aria-hidden="true">字</span>
+      <span class="topbar-copy"><strong>字潮 ZICHAO 2027</strong><small>品牌规范 · 4 个 A4 版面</small></span>
+    </div>
+    <nav class="board-nav" aria-label="版面导航">
+      <a href="#board-1">01 品牌本质</a>
+      <a href="#board-2">02 标志系统</a>
+      <a href="#board-3">03 色彩与字体</a>
+      <a href="#board-4">04 应用与语气</a>
+    </nav>
+    <a class="pdf-link" href="out/brand-book.pdf">PDF · A4 4 页</a>
+  </header>
+
+  <main id="boards" class="boards" aria-label="字潮 ZICHAO 2027 品牌规范">
+
+    <!-- ============ 01 · COVER / BRAND ESSENCE ============ -->
+    <section class="board board-cover" id="board-1" data-board="cover" aria-labelledby="b1-title">
+      <header class="board-header">
+        <span class="bh-left">字潮 ZICHAO 2027</span>
+        <span class="bh-center">BRAND BOOK / 品牌规范</span>
+        <span class="bh-right">01 / 04</span>
+      </header>
+      <div class="cover-main">
+        <p class="cover-eyebrow" data-bind="brand.descriptor">CITY TYPOGRAPHY ART WEEK</p>
+        <h1 class="cover-wordmark" id="b1-title" aria-label="字潮"><span class="cw-zi" aria-hidden="true">字</span><span class="cw-chao" aria-hidden="true">潮</span></h1>
+        <div class="cover-lockup">
+          <p class="cover-latin" data-bind="brand.latin">ZICHAO 2027</p>
+          <p class="cover-tagline" data-bind="brand.tagline">字体即城市 · 笔画即街道</p>
+        </div>
+        <div class="cover-meta">
+          <div><span class="label">DATES / 日期</span><strong data-bind="event.dates">2027.03.12—03.21</strong></div>
+          <div><span class="label">VENUE / 地点</span><strong data-bind="event.venue">上海·西岸艺术中心</strong></div>
+          <div><span class="label">EDITION / 届次</span><strong>第 7 届 · 四张海报 · 七天</strong></div>
+        </div>
+      </div>
+      <div class="cover-panel">
+        <div class="cover-panel-top">
+          <div class="cover-panel-copy">
+            <p class="label amber">BRAND ESSENCE / 品牌本质</p>
+            <p class="cover-statement" data-bind="brand.essence">把「字」放回街道尺度。</p>
+            <p class="cover-note" data-bind="brand.essenceNote">字潮相信，字体不是屏幕里的装饰，而是城市的骨架：招牌、门牌、路标、车票，都是字在生活里的落脚点。</p>
+            <p class="cover-panel-meta">2027.03.12—03.21 · 上海 · 西岸艺术中心</p>
+          </div>
+          <div class="cover-year" aria-hidden="true">2027</div>
+        </div>
+        <div class="cover-pillars" id="coverPillars"></div>
+        <footer class="board-footer on-dark">
+          <span data-bind="footer.left">字潮 ZICHAO 2027</span>
+          <span class="bf-center">品牌规范 / BRAND GUIDELINES</span>
+          <span>虚构品牌 · 仅作设计参考</span>
+        </footer>
+      </div>
+      <ul class="cover-colors" id="coverColors" aria-label="品牌五色：纸白、墨黑、朱红、墨绿、琥珀"></ul>
+    </section>
+
+    <!-- ============ 02 · LOGO SYSTEM ============ -->
+    <section class="board board-logo" id="board-2" data-board="logo" aria-labelledby="b2-title">
+      <header class="board-header">
+        <span class="bh-left">字潮 ZICHAO 2027</span>
+        <span class="bh-center">BRAND BOOK / 品牌规范</span>
+        <span class="bh-right">02 / 04</span>
+      </header>
+      <div class="board-body">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">02 — LOGO SYSTEM</p>
+            <h2 id="b2-title">标志系统</h2>
+          </div>
+          <p class="section-lead">以「字」「潮」两字为唯一标志主体；默认标准组合为黑「字」、红「潮」，可配 <span lang="en">ZICHAO 2027</span> 英文标识。所有组合必须遵守 8×8 网格、X 留白与最小尺寸。</p>
+        </div>
+
+        <div class="logo-lab">
+          <div class="lab-panel">
+            <div class="panel-head"><span class="label" lang="en">GRID CONSTRUCTION</span><span class="panel-zh">网格构成</span></div>
+            <div class="construction-stage">
+              <div class="construction-grid" aria-hidden="true"></div>
+              <div class="construction-mark" aria-hidden="true"><span class="czi">字</span><span class="cchao">潮</span></div>
+              <span class="dim dim-height" aria-hidden="true">8X</span>
+              <span class="dim dim-width" aria-hidden="true">2 × 8X</span>
+            </div>
+            <p class="panel-note" data-bind="logo.construction.note">每字 8 × 8 单元；「字」「潮」共用基线，字距为 0。</p>
+          </div>
+          <div class="lab-panel">
+            <div class="panel-head"><span class="label" lang="en">CLEAR SPACE</span><span class="panel-zh">安全留白</span></div>
+            <div class="clearspace-stage">
+              <div class="clearspace-box" data-clearspace-ratio="0.25" data-clearspace-unit="X">
+                <span class="x-tag x-top" aria-hidden="true">X</span>
+                <span class="x-tag x-bottom" aria-hidden="true">X</span>
+                <span class="x-tag x-left" aria-hidden="true">X</span>
+                <span class="x-tag x-right" aria-hidden="true">X</span>
+                <div class="clearspace-logo" aria-hidden="true"><span class="czi">字</span><span class="cchao">潮</span></div>
+              </div>
+            </div>
+            <p class="panel-note" data-bind="logo.clearSpace.definition">四边留白 ≥ 字高的 1/4（X = 字高 ÷ 4）。</p>
+          </div>
+        </div>
+
+        <div class="strip-head">
+          <span class="label">APPROVED VARIANTS</span><span class="strip-zh">四种底色组合</span>
+          <span class="strip-note">底色与字色只能使用品牌五色</span>
+        </div>
+        <div class="logo-variants" id="logoVariants"></div>
+
+        <div class="minsize-row">
+          <div class="minsize-head"><span class="label">MINIMUM SIZE</span><span class="minsize-zh">最小尺寸</span></div>
+          <div class="minsize-list" id="minSizes"></div>
+        </div>
+
+        <div class="misuse-head">
+          <div><span class="label">MISUSE / 禁用示例</span></div>
+          <p>以下用法均会削弱字标的识别与一致性；出现任一情况即视为不合规。</p>
+        </div>
+        <div class="misuse-grid" id="misuseGrid"></div>
+      </div>
+      <footer class="board-footer">
+        <span data-bind="footer.left">字潮 ZICHAO 2027</span>
+        <span class="bf-center" data-bind="footer.center">品牌规范 / 2027</span>
+        <span>虚构品牌 · 仅作设计参考</span>
+      </footer>
+    </section>
+
+    <!-- ============ 03 · COLOR & TYPOGRAPHY ============ -->
+    <section class="board board-color" id="board-3" data-board="color-type" aria-labelledby="b3-title">
+      <header class="board-header">
+        <span class="bh-left">字潮 ZICHAO 2027</span>
+        <span class="bh-center">BRAND BOOK / 品牌规范</span>
+        <span class="bh-right">03 / 04</span>
+      </header>
+      <div class="board-body">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">03 — COLOR &amp; TYPOGRAPHY</p>
+            <h2 id="b3-title">色彩与字体</h2>
+          </div>
+          <p class="section-lead">五个颜色、两种字体、七档字号。纸白负责呼吸，墨黑负责结构，朱红负责强调，墨绿负责主题，琥珀负责点睛。</p>
+        </div>
+
+        <div class="palette-grid" id="paletteGrid"></div>
+
+        <div class="usage">
+          <div class="usage-head"><span class="label">USAGE RATIO</span><span class="strip-zh">建议用量</span><span class="usage-note">合计 100% · 面积占比为长期平均值</span></div>
+          <div class="usage-bar" id="usageBar" role="img" aria-label="品牌五色建议用量：纸白 40%、墨黑 30%、朱红 16%、墨绿 10%、琥珀 4%"></div>
+          <p class="usage-legend" id="usageLegend"></p>
+        </div>
+
+        <div class="type-specimens">
+          <div class="type-panel type-serif">
+            <div class="panel-head"><span class="label" lang="en">DISPLAY / 展示字体</span><span class="type-name">Noto Serif SC Black</span></div>
+            <div class="serif-sample" aria-hidden="true"><span class="s-zi">字</span><span class="s-chao">潮</span></div>
+            <p class="serif-line">字体即城市</p>
+            <p class="type-meta">Noto Serif SC Black / 900 · 标题、字标、关键数字 · SIL OFL 1.1</p>
+          </div>
+          <div class="type-panel type-sans">
+            <div class="panel-head"><span class="label" lang="en">TEXT / 正文字体</span><span class="type-name">Noto Sans SC Regular / Bold</span></div>
+            <p class="sans-bold">字潮 2027</p>
+            <p class="sans-line">笔画即街道</p>
+            <p class="sans-meta">2027.03.12—03.21 / 上海·西岸艺术中心</p>
+            <p class="type-meta">Noto Sans SC Regular 400 / Bold 700 · 正文、信息、标签 · SIL OFL 1.1</p>
+          </div>
+        </div>
+
+        <div class="type-scale">
+          <div class="scale-row scale-head-row">
+            <span>TOKEN</span><span>字号 / 行高 / 字距</span><span>字体</span><span>用途</span>
+          </div>
+          <div id="typeScale"></div>
+        </div>
+
+        <div class="rules" id="typeRules"></div>
+
+        <div class="pairings">
+          <div class="pairing-head">
+            <span class="label">APPROVED PAIRINGS</span><span class="strip-zh">推荐配色</span>
+            <span class="pairing-note">以下组合的正文对比度均 ≥ 4.5:1</span>
+          </div>
+          <div class="pairing-grid" id="pairingGrid"></div>
+        </div>
+      </div>
+      <footer class="board-footer">
+        <span data-bind="footer.left">字潮 ZICHAO 2027</span>
+        <span class="bf-center" data-bind="footer.center">品牌规范 / 2027</span>
+        <span>虚构品牌 · 仅作设计参考</span>
+      </footer>
+    </section>
+
+    <!-- ============ 04 · APPLICATIONS & VOICE ============ -->
+    <section class="board board-application" id="board-4" data-board="application" aria-labelledby="b4-title">
+      <header class="board-header">
+        <span class="bh-left">字潮 ZICHAO 2027</span>
+        <span class="bh-center">BRAND BOOK / 品牌规范</span>
+        <span class="bh-right">04 / 04</span>
+      </header>
+      <div class="board-body">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">04 — APPLICATIONS &amp; VOICE</p>
+            <h2 id="b4-title">应用与语气</h2>
+          </div>
+          <p class="section-lead">同一套字、色与网格，落到海报、帆布袋、门票、工作证与社交卡片上；语气则保持直白、有节奏、在地与克制。</p>
+        </div>
+
+        <div class="poster-strip" id="posterGrid" aria-label="四张海报"></div>
+
+        <div class="application-quote">
+          <div>
+            <p class="aq-label">BRAND ESSENCE / 品牌宣言</p>
+            <p class="aq-text" data-bind="brand.essence">把「字」放回街道尺度。</p>
+            <p class="aq-meta">七天，四张海报，一座城市的字形现场。</p>
+          </div>
+          <p class="aq-side">2027<br>SHANGHAI<br>WEST BUND</p>
+        </div>
+
+        <div class="strip-head touch-head">
+          <span class="label">BRAND TOUCHPOINTS</span><span class="strip-zh">品牌触点</span>
+          <span class="strip-note">全部以 HTML / CSS / SVG 绘制，不使用外部图片</span>
+        </div>
+        <div class="touchpoints" id="touchpoints"></div>
+
+        <div class="voice-head">
+          <span class="label">VOICE / 语气原则</span>
+          <p>说话像城市，不像广告：具体、简短、有现场感。</p>
+        </div>
+        <div class="voice-principles" id="voicePrinciples"></div>
+        <div class="voice-lists">
+          <div class="voice-list do"><h4>要 / DO</h4><ul id="voiceDos"></ul></div>
+          <div class="voice-list dont"><h4>不要 / DON'T</h4><ul id="voiceDonts"></ul></div>
+        </div>
+        <p class="voice-sample">“<span data-bind="brand.tagline">字体即城市 · 笔画即街道</span>”</p>
+
+        <div class="colophon">
+          <div class="colophon-title">
+            <span class="label">COLOPHON</span>
+            <h3 data-bind="colophon.title">版权与制作</h3>
+          </div>
+          <div class="colophon-body">
+            <ul id="colophonLines"></ul>
+            <p class="colophon-note" data-bind="colophon.fictional">本手册品牌、活动、地点、人物与数据均为虚构。</p>
+          </div>
+        </div>
+      </div>
+      <footer class="board-footer">
+        <span data-bind="footer.left">字潮 ZICHAO 2027</span>
+        <span class="bf-center" data-bind="footer.center">品牌规范 / 2027</span>
+        <span>虚构品牌 · 仅作设计参考</span>
+      </footer>
+    </section>
+  </main>
+
+  <p class="hint" aria-hidden="true">字潮 ZICHAO 2027 · 品牌规范参考实现 · A4 1240 × 1754 px · 4 个版面</p>
+  <div class="print-root" id="printRoot" aria-hidden="true"></div>
+
+  <script src="src/content.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>

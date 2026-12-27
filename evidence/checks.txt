@@ -1,0 +1,95 @@
+PASS	files.required	missing=[]
+PASS	files.assets	reference boards, posters, fonts and OFL files
+PASS	content.sync	reference/src/content.js matches input/content.json
+PASS	content.task	schema/scene/difficulty/canvas/pdf
+PASS	content.palette	5 palette tokens, ratios sum 100, hex format
+PASS	content.type_logo	2 families / 7 scale / 4 rules / logo 0.25 / 16x8 / 4 variants / 4 min / 6 misuse
+PASS	content.application_voice	4 posters / 4 applications / 5 pairings / 4 voice principles / 3+3 do-dont / colophon
+PASS	refs.images	{'brand-01.png': (1240, 1754), 'brand-02.png': (1240, 1754), 'brand-03.png': (1240, 1754), 'brand-04.png': (1240, 1754)}
+PASS	posters.assets	{'poster-main.png': (1024, 1280), 'poster-night.png': (1024, 1280), 'poster-workshop.png': (1024, 1280), 'poster-forum.png': (1024, 1280)}
+PASS	fonts.assets	['NotoSansSC-Bold.otf', 'NotoSansSC-Regular.otf', 'NotoSerifSC-Black.otf', 'OFL-NotoSansSC.txt', 'OFL-NotoSerifSC.txt']
+PASS	impl.no_reference_bitmaps	no locked reference bitmap referenced by HTML/CSS/JS
+PASS	impl.no_external_urls	no CDN / remote font / remote image / fetch
+PASS	docs.r1_r2_expert	TASK has R1 -> R2, expert, 4 boards, misuse
+PASS	docs.rubric	rubric has V/F/Q/S, yes/no and test names
+PASS	docs.sources_license	sources/license: AI training-eval-modify, MIT, CC BY 4.0, OFL
+PASS	docs.no_credentials	hits=[]
+PASS	identify.fingerprint	d1b84b1bf36ff63d…
+PASS	identify.deterministic	two runs identical
+PASS	sources.ofl_files	OFL texts and SOURCES font licence
+PASS	sources.moss_prompt	prompts.json: model MOSS-Image / 4 prompts / 4 seeds
+PASS	print.css_a4_zoom	A4 page rule, zoom fit, print-page pagination
+PASS	render.default_4_boards	{'boards': 4, 'exportClass': False, 'nav': ['#board-1', '#board-2', '#board-3', '#board-4'], 'pdf': 'out/brand-book.pdf', 'skipHref': '#boards', 'skipTarget': True, 'lang': 'zh-CN', 'title': '字潮 ZICHAO 2027 · 品牌规范 / Brand Guidelines', 'h1': 1, 'h2': 3, 'sections': [{'labelledby': 'b1-title', 'exists': True}, {'labelledby': 'b2-title', 'exists': True}, {'labelledby': 'b3-title', 'exists': True}, {'labelledby': 'b4-title', 'exists': True}], 'printRootAria': 'true', 'printRootDisplay': 'none'}
+PASS	a11y.lang_title	lang=zh-CN title=字潮 ZICHAO 2027 · 品牌规范 / Brand Guidelines
+PASS	a11y.sections_headings	[{'labelledby': 'b1-title', 'exists': True}, {'labelledby': 'b2-title', 'exists': True}, {'labelledby': 'b3-title', 'exists': True}, {'labelledby': 'b4-title', 'exists': True}]
+PASS	a11y.print_root_hidden	aria=true display=none
+PASS	a11y.nav	4 anchors + PDF link
+PASS	render.cover.size	(1240, 1754)
+PASS	render.cover.overflow	{'sw': 1240, 'sh': 1754, 'dw': 1240, 'dh': 1754, 'iw': 1240, 'ih': 1754, 'visible': 1}
+PASS	metric.cover.mae	0.0000 <= 3
+PASS	metric.cover.ssim	1.00000 >= 0.985
+PASS	metric.cover.grid_mae	0.0000 <= 3
+PASS	render.logo.size	(1240, 1754)
+PASS	render.logo.overflow	{'sw': 1240, 'sh': 1754, 'dw': 1240, 'dh': 1754, 'iw': 1240, 'ih': 1754, 'visible': 1}
+PASS	metric.logo.mae	0.0000 <= 3
+PASS	metric.logo.ssim	1.00000 >= 0.985
+PASS	metric.logo.grid_mae	0.0000 <= 3
+PASS	render.color-type.size	(1240, 1754)
+PASS	render.color-type.overflow	{'sw': 1240, 'sh': 1754, 'dw': 1240, 'dh': 1754, 'iw': 1240, 'ih': 1754, 'visible': 1}
+PASS	metric.color-type.mae	0.0000 <= 3
+PASS	metric.color-type.ssim	1.00000 >= 0.985
+PASS	metric.color-type.grid_mae	0.0000 <= 3
+PASS	render.application.size	(1240, 1754)
+PASS	render.application.overflow	{'sw': 1240, 'sh': 1754, 'dw': 1240, 'dh': 1754, 'iw': 1240, 'ih': 1754, 'visible': 1}
+PASS	metric.application.mae	0.0000 <= 3
+PASS	metric.application.ssim	1.00000 >= 0.985
+PASS	metric.application.grid_mae	0.0000 <= 3
+PASS	render.export_only_one	one .board.is-export in export mode
+PASS	render.print_dom	{'pages': 4, 'boards': 4, 'printMode': True, 'aria': 'true', 'ids': 0, 'boardsHidden': True}
+PASS	render.print_root_aria	{'pages': 4, 'boards': 4, 'printMode': True, 'aria': 'true', 'ids': 0, 'boardsHidden': True}
+PASS	network.no_external_requests	[]
+PASS	console.no_errors	[]
+PASS	text.cover.wordmark_meta	wordmark / latin / tagline / dates / venue / header
+PASS	text.cover.essence_pillars	essence + 3 brand pillars
+PASS	text.cover.colorbar	5 color names in cover bar
+PASS	text.logo.headings	headings + grid + clearspace
+PASS	text.logo.variants	4 approved variants
+PASS	text.logo.minsize	4 minimum sizes
+PASS	text.logo.misuse	6 misuse examples with titles
+PASS	text.color.headings	headings + 5 color names
+PASS	text.color.palette	all HEX / RGB / CMYK / ratio / usage strings
+PASS	text.color.type_scale	2 families + 7 scale rows
+PASS	text.color.rules	4 typography rules
+PASS	text.color.pairings	5 approved pairings
+PASS	text.app.posters	4 posters + captions
+PASS	text.app.touchpoints	4 touchpoints + notes
+PASS	text.app.voice	4 voice principles + do/don't
+PASS	text.app.colophon	colophon + fictional statement
+PASS	text.footers	4 boards have brand footer + fictional note
+PASS	color.css_vars	{'paper': '#F3F0E5', 'ink': '#0A0A0A', 'red': '#A2080A', 'green': '#0B2B22', 'amber': '#FF8A3D'}
+PASS	color.cover_bar	['rgb(243, 240, 229)', 'rgb(10, 10, 10)', 'rgb(162, 8, 10)', 'rgb(11, 43, 34)', 'rgb(255, 138, 61)']
+PASS	color.swatch_pixels	['rgb(243, 240, 229)', 'rgb(10, 10, 10)', 'rgb(162, 8, 10)', 'rgb(11, 43, 34)', 'rgb(255, 138, 61)']
+PASS	color.usage_bar	[{'ratio': 40, 'grow': 40, 'bg': 'rgb(243, 240, 229)', 'label': '40%'}, {'ratio': 30, 'grow': 30, 'bg': 'rgb(10, 10, 10)', 'label': '30%'}, {'ratio': 16, 'grow': 16, 'bg': 'rgb(162, 8, 10)', 'label': '16%'}, {'ratio': 10, 'grow': 10, 'bg': 'rgb(11, 43, 34)', 'label': '10%'}, {'ratio': 4, 'grow': 4, 'bg': 'rgb(255, 138, 61)', 'label': '4%'}]
+PASS	logo.clearspace_geometry	{'ratio': '0.25', 'unit': 'X', 'padTop': 30, 'padLeft': 30, 'logoH': 120}
+PASS	logo.construction_grid	{'bgSize': '30px 30px', 'w': 480, 'h': 240, 'markFont': '240px'}
+PASS	logo.variant_colors	[('paper', 'rgb(243, 240, 229)'), ('ink', 'rgb(10, 10, 10)'), ('red', 'rgb(162, 8, 10)'), ('green', 'rgb(11, 43, 34)')]
+PASS	logo.min_size_dom	[{'id': 'print-lockup', 'value': '24 mm', 'text': '字\n潮\n印刷 · 组合\n24 mm'}, {'id': 'digital-lockup', 'value': '160 px', 'text': '字\n潮\n数字 · 组合\n160 px'}, {'id': 'print-mark', 'value': '10 mm', 'text': '字\n印刷 · 单字标\n10 mm'}, {'id': 'digital-mark', 'value': '48 px', 'text': '字\n数字 · 单字标\n48 px'}]
+PASS	logo.misuse_styles	[('stretch', 'matrix(1.55, 0, 0, 1, 0, 0)', '"✕"'), ('recolor', 'none', '"✕"'), ('outline', 'none', '"✕"'), ('rotate', 'matrix(0.981627, -0.190809, 0.190809, 0.981627, 0, 0)', '"✕"'), ('crowd', 'none', '"✕"'), ('split', 'none', '"✕"')]
+PASS	type.fonts_loaded	{'loaded': 'loaded', 'serif': True, 'sans400': True, 'sans700': True, 'wordmark': '"Noto Serif SC", "Songti SC", SimSun, serif', 'h2': '"Noto Serif SC", "Songti SC", SimSun, serif', 'lead': '"Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif', 'latin': '"Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif'}
+PASS	type.computed_families	wordmark="Noto Serif SC", "Songti SC", SimSun, serif lead="Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif
+PASS	type.scale_dom	['display', 'h1', 'h2', 'lead', 'body', 'caption', 'label']
+PASS	type.rules_dom	['两种字体，分清主次', '中文行高 1.5–1.7', '中英并置留 1/4 em', '红色只做强调']
+PASS	posters.images_alt	[('main', 1024, 1280, '字潮 2027 主视觉海报'), ('night', 1024, 1280, '字潮 2027 夜场海报'), ('workshop', 1024, 1280, '字潮 2027 工作坊海报'), ('forum', 1024, 1280, '字潮 2027 论坛海报')]
+PASS	touchpoints.drawn	[('tote', 1, False), ('ticket', 1, False), ('badge', 1, False), ('social', 1, False)]
+PASS	a11y.contrast_pairs	[('paper-ink', 17.35), ('ink-paper', 17.35), ('red-paper', 7.15), ('green-amber', 6.48), ('amber-ink', 8.44)]
+PASS	a11y.skip_focus_motion	focus-visible / reduced-motion / skip-link
+PASS	pdf.export	8702531 bytes
+PASS	pdf.pages_4	4
+PASS	pdf.page_size	[(209.89, 297.01), (209.89, 297.01), (209.89, 297.01), (209.89, 297.01)]
+PASS	pdf.text_page1	cover text
+PASS	pdf.text_page2	logo text
+PASS	pdf.text_page3	color/type text
+PASS	pdf.text_page4	application text
+PASS	pdf.fonts_embedded	['Noto Sans SC', 'Noto Serif CJK SC', 'Segoe UI Symbol']
+
+TOTAL	93	PASSED	93

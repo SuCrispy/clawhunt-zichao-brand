@@ -1,0 +1,46 @@
+{
+  "cover": {
+    "board": "01",
+    "ref": "brand-01.png",
+    "mae": 0.0,
+    "ssim_256x320": 1.0,
+    "grid_mae_16x20": 0.0,
+    "size": [
+      1240,
+      1754
+    ]
+  },
+  "logo": {
+    "board": "02",
+    "ref": "brand-02.png",
+    "mae": 0.0,
+    "ssim_256x320": 1.0,
+    "grid_mae_16x20": 0.0,
+    "size": [
+      1240,
+      1754
+    ]
+  },
+  "color-type": {
+    "board": "03",
+    "ref": "brand-03.png",
+    "mae": 0.0,
+    "ssim_256x320": 1.0,
+    "grid_mae_16x20": 0.0,
+    "size": [
+      1240,
+      1754
+    ]
+  },
+  "application": {
+    "board": "04",
+    "ref": "brand-04.png",
+    "mae": 0.0,
+    "ssim_256x320": 1.0,
+    "grid_mae_16x20": 0.0,
+    "size": [
+      1240,
+      1754
+    ]
+  }
+}
